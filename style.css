@@ -76,3 +76,60 @@ footer a{color:#eee}
 /* Discord community link */
 .button.discord-join{background:transparent;border:1px solid #e23b45;color:#fff;padding:14px 18px}
 .button.discord-join:hover{background:#180d0e;border-color:#f05a63}
+
+/* MOBILE NAVIGATION FIX */
+@media (max-width: 760px) {
+  .site-header {
+    height: 78px;
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7vw;
+    gap: 16px;
+  }
+  .brand { flex: 1; }
+  .social-icons { display: none; }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    color: #f4f4f4;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background: #101010;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: 78px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 12px 7vw 22px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    background: #101010;
+    border-bottom: 1px solid #333;
+    box-shadow: 0 14px 24px #0008;
+  }
+  .nav.open { display: flex; }
+  .nav a {
+    display: block;
+    padding: 15px 0;
+    color: #ddd;
+    font-size: 13px;
+    border-bottom: 1px solid #292929;
+  }
+  .nav a:last-child { border-bottom: 0; }
+  .nav a.active { color: #e23b45; }
+  .nav a.active:after { display: none; }
+}
